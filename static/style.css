@@ -84,7 +84,8 @@ code {
 
 img[alt="BTC Logo"],
 img[alt="ETH Logo"],
-img[alt="XMR Logo"] {
+img[alt="XMR Logo"],
+img[alt="XNO Logo"] {
 	max-width: 1em ;
 	max-height: 1em ;
 	display: inline ;

@@ -16,6 +16,9 @@
 {{- if $author.eth }}
 <li><img src="/pix/eth.svg" alt="ETH Logo">Ether: <code>{{ $author.eth }}</code></li>
 {{- end -}}
+{{- if $author.xno }}
+<li><img src="/pix/xno.svg" alt="XNO Logo">Nano: <code style="overflow-wrap:break-word">{{ $author.xno }}</code></li>
+{{- end -}}
 {{- if $author.donate }}
 <li><a href="{{ $author.donate }}">Donate/Tip</a></li>
 {{- end -}}
